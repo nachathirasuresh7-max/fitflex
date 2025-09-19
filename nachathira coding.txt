@@ -1,0 +1,77 @@
+# fitflex.py
+
+users = {}
+workout_plans = {}
+meal_logs = {}
+
+def register():
+    username = input("Enter a new username: ")
+    if username in users:
+        print("Username already exists. Try again.")
+        return
+    password = input("Enter a password: ")
+    users[username] = password
+    workout_plans[username] = []
+    meal_logs[username] = []
+    print("Registration successful!")
+
+def login():
+    username = input("Enter your username: ")
+    password = input("Enter your password: ")
+    if users.get(username) == password:
+        print(f"Welcome back, {username}!")
+        user_dashboard(username)
+    else:
+        print("Invalid credentials. Try again.")
+
+def user_dashboard(username):
+    while True:
+        print("\n--- FitFlex Dashboard ---")
+        print("1. Add Workout Plan")
+        print("2. Add Meal Log")
+        print("3. View Daily Summary")
+        print("4. Logout")
+        choice = input("Choose an option: ")
+
+        if choice == '1':
+            workout = input("Enter workout details: ")
+            workout_plans[username].append(workout)
+            print("Workout added!")
+        elif choice == '2':
+            meal = input("Enter your meal: ")
+            meal_logs[username].append(meal)
+            print("Meal logged!")
+        elif choice == '3':
+            print("\n--- Daily Summary ---")
+            print("Workouts:")
+            for w in workout_plans[username]:
+                print(f" - {w}")
+            print("Meals:")
+            for m in meal_logs[username]:
+                print(f" - {m}")
+        elif choice == '4':
+            print("Logged out.")
+            break
+        else:
+            print("Invalid option.")
+
+def main():
+    while True:
+        print("\n=== Welcome to FitFlex ===")
+        print("1. Register")
+        print("2. Login")
+        print("3. Exit")
+        choice = input("Choose an option: ")
+
+        if choice == '1':
+            register()
+        elif choice == '2':
+            login()
+        elif choice == '3':
+            print("Thank you for using FitFlex!")
+            break
+        else:
+            print("Invalid option. Try again.")
+
+if _name_ == "_main_":
+    main()

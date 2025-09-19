@@ -1,0 +1,53 @@
+=== Welcome to FitFlex ===
+1. Register
+2. Login
+3. Exit
+Choose an option: 1
+Enter a new username: arun
+Enter a password: 1234
+Registration successful!
+
+=== Welcome to FitFlex ===
+1. Register
+2. Login
+3. Exit
+Choose an option: 2
+Enter your username: arun
+Enter your password: 1234
+Welcome back, arun!
+
+--- FitFlex Dashboard ---
+1. Add Workout Plan
+2. Add Meal Log
+3. View Daily Summary
+4. Logout
+Choose an option: 1
+Enter workout details: 30 min Cardio and Pushups
+Workout added!
+
+--- FitFlex Dashboard ---
+1. Add Workout Plan
+2. Add Meal Log
+3. View Daily Summary
+4. Logout
+Choose an option: 2
+Enter your meal: Breakfast - Oats and Banana
+Meal logged!
+
+--- FitFlex Dashboard ---
+1. Add Workout Plan
+2. Add Meal Log
+3. View Daily Summary
+4. Logout
+Choose an option: 3
+
+--- Daily Summary ---
+Workouts:
+ - 30 min Cardio and Pushups
+Meals:
+ - Breakfast - Oats and Banana
+
+--- FitFlex Dashboard ---
+1. Add Workout Plan
+2. Add Meal Log
+3. View Dail
